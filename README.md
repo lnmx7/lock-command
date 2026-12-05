@@ -4,6 +4,7 @@
 
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/lock-command)
 
+**Language:** JavaScript  
 `Discord` `Discord.js` `Slash Commands` `Lock` `Moderation` `Bot` `Code`
 
 ## 🚀 Setup
