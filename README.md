@@ -5,7 +5,7 @@
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/lock-command)
 
 **Language:** JavaScript  
-`Discord` `Discord.js` `Slash Commands` `Lock` `Moderation` `Bot` `Code`
+`Discord` `discord.js` `Slash Commands` `Lock` `Moderation` `Bot` `Code`
 
 ## 🚀 Setup
 1. Put the code in a `lock.js` file inside the `commands` folder of your bot project (works with the command handler on this site)
