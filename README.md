@@ -2,7 +2,7 @@
 
 > A ready /lock slash command: locks sending for everyone in a channel or unlocks it with one option, works on the current channel or one you pick, and resets the permission to default on unlock instead of force-allowing it.
 
-[🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/lock-command)
+[🌐 Live page / صفحة المشروع](https://lnmxapp.com/w/lock-command)
 
 **Language:** JavaScript  
 `Discord` `discord.js` `Slash Commands` `Lock` `Moderation` `Bot` `Code`
@@ -33,6 +33,6 @@ See [`lock.js`](lock.js).
 أمر سلاش /lock جاهز: يقفل الكتابة على الجميع في روم أو يفتحها بخيار واحد، يشتغل على الروم الحالي أو روم تحدده، ويرجع الصلاحية للوضع الطبيعي عند الفتح بدل ما يسمح بها بالقوة.
 
 ---
-Made with ❤️ — more projects at https://ahmadds.qzz.io
+Made with ❤️ — more projects at https://lnmxapp.com
 
 📦 [All versions / كل الإصدارات](https://github.com/lnmx7/lock-command/releases)
